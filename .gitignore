@@ -401,3 +401,14 @@ FodyWeavers.xsd
 .vscode/
 build/
 flex_gemm.egg-info/
+
+# --- AMD ROCm port additions ---
+# Claude Code session artifacts (project-internal, never publish)
+CLAUDE.md
+**/CLAUDE.md
+.claude/
+.claude_*
+
+# HIP/ROCm build intermediates
+*.prehip
+*.hip.o
